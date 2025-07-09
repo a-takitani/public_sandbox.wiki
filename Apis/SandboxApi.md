@@ -22,7 +22,7 @@ This endpoint does not need any parameter.
 
 ### Return type
 
-[**SandBoxResponse**](Models/SandBoxResponse)
+[**SandBoxResponse**](SandBoxResponse)
 
 ### Authorization
 
