@@ -4,11 +4,11 @@ All URIs are relative to *http://localhost:8080*
 
 | Method | HTTP request | Description |
 |------------- | ------------- | -------------|
-| [[**1**|SandboxApi]] | **GET** /v1/sandbox | GETエンドポイント |
+| [**1**](SandboxApi#1) | **GET** /v1/sandbox | GETエンドポイント |
 | [**2**](SandboxApi.md#2) | **GET** /v1/sandbox/param | GETエンドポイント |
 | [**3**](SandboxApi.md#3) | **POST** /v1/sandbox | POSTエンドポイント |
 
-[[**1**|SandboxApi]] 
+
 <a name="1"></a>
 # **1**
 > SandBoxResponse 1()
@@ -22,7 +22,7 @@ This endpoint does not need any parameter.
 
 ### Return type
 
-[**SandBoxResponse**](../Models/SandBoxResponse.md)
+[**SandBoxResponse**](Models/SandBoxResponse)
 
 ### Authorization
 
