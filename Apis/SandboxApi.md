@@ -4,7 +4,7 @@ All URIs are relative to *http://localhost:8080*
 
 | Method | HTTP request | Description |
 |------------- | ------------- | -------------|
-| [[**1**|SandboxApi.md#1]] | **GET** /v1/sandbox | GETエンドポイント |
+| [[**1**|SandboxApi]] | **GET** /v1/sandbox | GETエンドポイント |
 | [**2**](SandboxApi.md#2) | **GET** /v1/sandbox/param | GETエンドポイント |
 | [**3**](SandboxApi.md#3) | **POST** /v1/sandbox | POSTエンドポイント |
 
