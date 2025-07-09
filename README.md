@@ -7,16 +7,16 @@ All URIs are relative to *http://localhost:8080*
 
 | Class | Method | HTTP request | Description |
 |------------ | ------------- | ------------- | -------------|
-| *SandboxApi* | [**1**](Apis/SandboxApi.md#1) | **GET** /v1/sandbox | GETエンドポイント |
-*SandboxApi* | [**2**](Apis/SandboxApi.md#2) | **GET** /v1/sandbox/param | GETエンドポイント |
-*SandboxApi* | [**3**](Apis/SandboxApi.md#3) | **POST** /v1/sandbox | POSTエンドポイント |
+| *SandboxApi* | [**1**](SandboxApi#1) | **GET** /v1/sandbox | GETエンドポイント |
+*SandboxApi* | [**2**](SandboxApi#2) | **GET** /v1/sandbox/param | GETエンドポイント |
+*SandboxApi* | [**3**](SandboxApi#3) | **POST** /v1/sandbox | POSTエンドポイント |
 
 
 <a name="documentation-for-models"></a>
 ## Documentation for Models
 
- - [SandBoxRequest](./Models/SandBoxRequest.md)
- - [SandBoxResponse](./Models/SandBoxResponse.md)
+ - [SandBoxRequest](SandBoxRequest)
+ - [SandBoxResponse](SandBoxResponse)
 
 
 <a name="documentation-for-authorization"></a>
